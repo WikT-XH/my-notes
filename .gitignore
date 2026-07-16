@@ -1,0 +1,10 @@
+# 系统缓存文件
+.DS_Store
+# 日志、临时文件
+*.log
+*.tmp
+# 编译产物 C语言
+*.exe
+*.o
+# Windows临时文件
+Thumbs.db
